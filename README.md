@@ -2,7 +2,7 @@
 
 **AI & Software Engineer at ITNB AG · Computer Science MSc student at EPFL**
 
-At ITNB AG, I lead development of **SQUDO AI**, a platform that helps security analysts investigate alerts and respond to threats. The work ranges from designing the interface analysts use to running the platform in a pilot environment.
+At ITNB AG, we build **SQUDO AI** to help security analysts investigate alerts and respond to threats. We design the interface analysts use and run the platform in a pilot environment.
 
 <details>
 <summary>Background</summary>
