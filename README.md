@@ -7,9 +7,14 @@ At ITNB AG, we build **SQUDO AI** to help security analysts investigate alerts a
 <details>
 <summary>Background</summary>
 
-During my master’s at EPFL, our four-person team built a **510 MB STEM tutor** that runs locally. My contribution was the retrieval system, including testing seven knowledge bases to find which ones improved the tutor’s answers.
+At **ITNB AG**, we build **SQUDO AI**, an AI analyst that helps security teams detect threats, investigate alerts, and respond. 
 
-At Neural Wave, our team rebuilt Swisscom’s customer service chatbot in 48 hours and won the **Swisscom Challenge**. At LauzHack, our approach to clustering transaction data earned the **UBS Innovation Award**. [LauzHack project](https://github.com/MicheleSmaldone/UBS-challenge-lauzhack24)
+After earning a bachelor’s in Informatics at **USI**, I’m pursuing a master’s in Computer Science at **EPFL**. 
+
+My EPFL projects include building a local STEM tutor, evaluating language models for tutoring and automated grading, studying how reinforcement learning affects visual reasoning, developing an explainable hate speech classifier, and detecting seizures in EEG recordings with graph neural networks.
+
+At Neural Wave, our team rebuilt Swisscom’s customer service chatbot in 48 hours and won the **Swisscom Challenge**. 
+At LauzHack, our approach to clustering transaction data earned the **UBS Innovation Award**. [LauzHack project](https://github.com/MicheleSmaldone/UBS-challenge-lauzhack24)
 
 </details>
 
