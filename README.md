@@ -1,19 +1,18 @@
 # Michele Smaldone
 
-**AI & Software Engineer at ITNB AG · Computer Science MSc student at EPFL**
+I work on [SQUDO AI](https://squdo.ch/) at **ITNB AG**, where our team builds software to help security analysts investigate alerts. I’m also pursuing an MSc in Computer Science at **EPFL**.
 
-At **ITNB AG**, we build **SQUDO AI**, an AI analyst that helps security teams detect threats, investigate alerts, and respond. 
+## AI security and evaluation
 
-<details>
-<summary>Background</summary>
+**BackdoorLLM · EPFL semester project**  
+I studied how to measure backdoor behavior in language models and evaluate defenses. When some results differed sharply from the [BackdoorLLM](https://github.com/bboylyg/BackdoorLLM) paper, I compared two versions of the evaluation procedure on the same models. That helped explain the gap.
 
-After earning a bachelor’s in Informatics at **USI**, I’m pursuing a master’s in Computer Science at **EPFL**. 
+**[CIRCUIT](https://github.com/PipsCods/CIRCUIT) · Citation retrieval**  
+Our team tested how well language models could find influential papers. I added a [baseline without search tools](https://github.com/PipsCods/CIRCUIT/commit/6be88fda6dad688d60926836cb81006241b6e686) so we could measure how much retrieval helped. I also built the [demo interface](https://github.com/PipsCods/CIRCUIT/commit/02b4c01cf32965c233ca60b36a3429afe855df21).
 
-My EPFL projects include building a local STEM tutor, evaluating language models for tutoring and automated grading, studying how reinforcement learning affects visual reasoning, developing an explainable hate speech classifier, and detecting seizures in EEG recordings with graph neural networks.
+## Hackathons
 
-At Neural Wave, our team rebuilt Swisscom’s customer service chatbot in 48 hours and won the **Swisscom Challenge**. 
-At LauzHack, our approach to clustering transaction data earned the **UBS Innovation Award**. [LauzHack project](https://github.com/MicheleSmaldone/UBS-challenge-lauzhack24)
-
-</details>
+- **[UBS Innovation Award · LauzHack 2024](https://github.com/MicheleSmaldone/lauzhack-2024-ubs)** — Our team placed second in the UBS challenge by using embeddings and clustering to identify records for the same counterparty.
+- **Swisscom Challenge winner · Neural Wave** — Our team rebuilt Swisscom’s customer service chatbot in 48 hours.
 
 [LinkedIn](https://www.linkedin.com/in/michele-smaldone)
