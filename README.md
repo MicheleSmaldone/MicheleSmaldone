@@ -1,6 +1,6 @@
 # Michele Smaldone
 
-At **ITNB AG**, I build [SQUDO AI](https://squdo.ch/), which helps security analysts investigate alerts and trace findings back to the underlying evidence. I’m also pursuing an MSc in Computer Science at **EPFL**.
+At **ITNB AG**, I build [SQUDO AI](https://squdo.ch/), which helps security analysts save up to 250 hours a month on alert investigations. I’m also pursuing an MSc in Computer Science at **EPFL**.
 
 ## AI safety research
 
